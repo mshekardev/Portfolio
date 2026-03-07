@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shekar Mamidi | Frontend Engineer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap');
+        body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
+        .gradient-text {
+            background: linear-gradient(90deg, #3b82f6, #2563eb);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .reveal { opacity: 0; transform: translateY(30px); transition: all 0.8s ease-out; }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+        .glass-card { background: rgba(255, 255, 255, 0.8); backdrop-filter: blur(10px); border: 1px solid rgba(229, 231, 235, 0.5); }
+        .card-hover:hover { transform: translateY(-8px); box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1); }
+    </style>
+</head>
+<body class="bg-[#fafafa] text-gray-900 overflow-x-hidden">
+
+
+    <nav class="fixed w-full bg-white/80 backdrop-blur-md z-50 border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <span class="text-2xl font-extrabold tracking-tighter">SHEKAR<span class="text-blue-600">.M</span></span>
+            <div class="hidden md:flex space-x-10 font-bold text-xs text-gray-400 uppercase tracking-[0.2em]">
+                <a href="#services" class="hover:text-blue-600 transition">Services</a>
+                <a href="#projects" class="hover:text-blue-600 transition">Work</a>
+                <a href="#experience" class="hover:text-blue-600 transition">Journey</a>
+                <a href="#tech" class="hover:text-blue-600 transition">Tech</a>
+            </div>
+            <div class="flex items-center gap-6">
+                <a href="files/SomeShekar_Rao_Mamidi_FlowCV_Resume_2026-03-07 (1).pdf" download class="hidden sm:flex items-center text-sm font-bold text-blue-600 bg-blue-50 px-4 py-2 rounded-full hover:bg-blue-100 transition">
+                    <i class="fa-solid fa-file-arrow-down mr-2"></i> CV
+                </a>
+                <a href="mailto:shekarmamidi430@gmail.com" class="bg-black text-white px-6 py-2.5 rounded-full text-sm font-bold hover:bg-gray-800 transition shadow-xl">Hire Me</a>
+            </div>
+        </div>
+    </nav>
+
+  
+    <section class="pt-40 pb-20 px-6">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-12">
+            <div class="flex-1 text-left">
+
+                <h1 class="text-6xl md:text-8xl font-black mb-6 tracking-tight leading-none">
+                    I code <span class="gradient-text">Scalable</span> digital systems.
+                </h1>
+                <p class="text-xl text-gray-500 mb-10 leading-relaxed max-w-xl">
+                     Frontend Engineer at <strong>Pragmatiq Systems</strong>. 
+                     Designing user interfaces in Figma and developing modern web applications using HTML, CSS, JavaScript, React, and Next.js. 
+                     Building responsive websites for both web and mobile while integrating APIs and basic SQL database connectivity.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="#projects" class="bg-black text-white px-10 py-4 rounded-xl font-bold hover:scale-105 transition shadow-2xl">View Projects</a>
+                    <a href="files/SomeShekar_Rao_Mamidi_FlowCV_Resume_2026-03-07 (1).pdf" download class="border-2 border-blue-600 text-blue-600 px-8 py-4 rounded-xl font-bold hover:bg-blue-50 transition flex items-center">
+                        <i class="fa-solid fa-download mr-3"></i> Download CV
+                    </a>
+                </div>
+                <div class="flex items-center space-x-6 mt-12">
+                    <a href="https://github.com" target="_blank" class="text-gray-400 hover:text-black transition text-2xl"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://linkedin.com" target="_blank" class="text-gray-400 hover:text-blue-600 transition text-2xl"><i class="fa-brands fa-linkedin"></i></a>
+                </div>
+            </div>
+     <div class="flex-1 relative hidden md:block -mt-[150px]">
+<div class="bg-blue-300 w-full h-[440px] rounded-3xl rotate-3 absolute inset-0 opacity-10"></div>
+
+    <div class="bg-white p-8 rounded-3xl border border-gray-100 shadow-2xl -rotate-3 relative z-10">
+        <div class="flex space-x-2 mb-6">
+            <div class="w-3 h-3 rounded-full bg-red-400"></div>
+            <div class="w-3 h-3 rounded-full bg-yellow-400"></div>
+            <div class="w-3 h-3 rounded-full bg-green-400"></div>
+        </div>
+
+        <code class="text-sm text-blue-600 leading-relaxed">
+            const Developer = () => { <br>
+            &nbsp;&nbsp;return ( <br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&lt;Profile <br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;name="Shekar" <br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;internship="Pragmatiq" <br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;stack={["Next.js", "AntD"]} <br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;focus="Pixel-Perfection" <br>
+            &nbsp;&nbsp;&nbsp;&nbsp;/&gt; <br>
+            &nbsp;&nbsp;) <br>
+            }
+        </code>
+    </div>
+</div>
+        </div>
+    </section>
+
+
+ <section class="py-12 bg-white border-y border-gray-100">
+    <div class="max-w-7xl mx-auto px-6">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+
+            <div>
+                <div class="text-4xl font-black text-gray-900">20+</div>
+                <div class="text-xs font-bold text-gray-400 uppercase mt-2 tracking-widest">
+                    UI Components
+                </div>
+            </div>
+
+            <div>
+                <div class="text-4xl font-black text-gray-900">40%</div>
+                <div class="text-xs font-bold text-gray-400 uppercase mt-2 tracking-widest">
+                    Faster Load Time
+                </div>
+            </div>
+
+            <div>
+                <div class="text-4xl font-black text-gray-900">100%</div>
+                <div class="text-xs font-bold text-gray-400 uppercase mt-2 tracking-widest">
+                    Mobile Responsive
+                </div>
+            </div>
+
+            <div>
+                <div class="text-4xl font-black text-gray-900">WCAG</div>
+                <div class="text-xs font-bold text-gray-400 uppercase mt-2 tracking-widest">
+                    Accessibility Standards
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<section id="services" class="py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+
+        <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+
+            <div class="max-w-2xl">
+                <h2 class="text-xs font-black text-blue-600 uppercase tracking-[0.3em] mb-4">
+                    Expertise
+                </h2>
+
+                <h3 class="text-4xl font-black tracking-tight">
+                    Technical Value Proposition
+                </h3>
+            </div>
+
+            <p class="text-gray-500 max-w-sm font-medium">
+                Delivering business growth through strong engineering practices and thoughtful UI/UX design.
+            </p>
+
+        </div>
+
+
+        <div class="grid md:grid-cols-3 gap-8">
+
+            <div class="p-8 rounded-3xl bg-gray-50 hover:bg-white border border-transparent hover:border-blue-100 transition duration-300 card-hover">
+
+                <div class="w-12 h-12 bg-blue-600 text-white rounded-xl flex items-center justify-center mb-6 shadow-lg shadow-blue-200">
+                    <i class="fa-solid fa-layer-group"></i>
+                </div>
+
+                <h4 class="text-xl font-bold mb-4">
+                    Design Systems
+                </h4>
+
+                <p class="text-gray-500 leading-relaxed text-sm">
+                    Building modular, reusable component libraries using Ant Design and Tailwind CSS to ensure UI consistency across projects.
+                </p>
+
+            </div>
+
+
+            <div class="p-8 rounded-3xl bg-gray-50 hover:bg-white border border-transparent hover:border-indigo-100 transition duration-300 card-hover">
+
+                <div class="w-12 h-12 bg-indigo-600 text-white rounded-xl flex items-center justify-center mb-6 shadow-lg shadow-indigo-200">
+                    <i class="fa-solid fa-bolt"></i>
+                </div>
+
+                <h4 class="text-xl font-bold mb-4">
+                    Performance Optimization
+                </h4>
+
+                <p class="text-gray-500 leading-relaxed text-sm">
+                    Optimizing Next.js applications for Core Web Vitals, reducing LCP and improving Lighthouse performance scores.
+                </p>
+
+            </div>
+
+
+            <div class="p-8 rounded-3xl bg-gray-50 hover:bg-white border border-transparent hover:border-emerald-100 transition duration-300 card-hover">
+
+                <div class="w-12 h-12 bg-emerald-600 text-white rounded-xl flex items-center justify-center mb-6 shadow-lg shadow-emerald-200">
+                    <i class="fa-solid fa-code-compare"></i>
+                </div>
+
+                <h4 class="text-xl font-bold mb-4">
+                    API Integration
+                </h4>
+
+                <p class="text-gray-500 leading-relaxed text-sm">
+                    Connecting React interfaces with RESTful APIs and SQL databases to build seamless, data-driven user experiences.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<section id="projects" class="py-24">
+    <div class="max-w-7xl mx-auto px-6">
+        <h2 class="text-4xl font-black mb-16 tracking-tight">Selected Work</h2>
+        
+        <div class="grid gap-24">
+     
+           
+            <div class="group relative flex flex-col md:flex-row gap-12 reveal">
+
+<div class="flex-1 mt-[10px]">
+  <div>
+    <img 
+      src="images/pragmatiq.png"
+      alt="Pragmatiq Systems Website"
+      class="w-[600px] h-[350px] rounded-xl"
+    >
+  </div>
+</div>
+
+                <div class="flex-1 flex flex-col justify-center">
+                    <div class="flex gap-2 mb-6">
+                        <span class="px-4 py-1 rounded-full bg-blue-100 text-blue-700 text-xs font-bold">NEXT.JS</span>
+                        <span class="px-4 py-1 rounded-full bg-gray-100 text-gray-700 text-xs font-bold">ANT DESIGN</span>
+                    </div>
+
+                    <h3 class="text-4xl font-black mb-6">Pragmatiq Systems Official Web</h3>
+
+                    <p class="text-gray-600 text-lg mb-8 leading-relaxed">
+                    Built the Pragmatiq corporate website using Next.js and Ant Design, converting wireframes into a high-performance, SEO-optimized, fully responsive web and mobile experience.
+                    </p>
+
+                    <div class="grid grid-cols-2 gap-6 mb-10">
+                        <div>
+                            <h5 class="text-xs font-black text-gray-400 uppercase tracking-widest mb-2">Role</h5>
+                            <p class="text-sm font-bold">Frontend Developer</p>
+                        </div>
+                        <div>
+                            <h5 class="text-xs font-black text-gray-400 uppercase tracking-widest mb-2">Impact</h5>
+                            <p class="text-sm font-bold">40% Speed Boost</p>
+                        </div>
+                    </div>
+
+                    <a href="https://website-8jg8.vercel.app/" target="_blank" rel="noopener noreferrer" class="text-lg font-black inline-flex items-center text-blue-600 hover:gap-3 transition-all">
+                        Visit Live Site <i class="fa-solid fa-arrow-right-long ml-2"></i>
+                    </a>
+                </div>
+            </div>
+
+
+           
+            <div class="group relative flex flex-col md:flex-row-reverse gap-12 reveal">
+
+               <div class="flex-1 mt-[10px]">
+  <div>
+    <img 
+      src="images/pragmatiq1.png"
+      alt="Pragmatiq Systems Website"
+      class="w-[600px] h-[350px] rounded-xl"
+    >
+  </div>
+</div>
+
+                <div class="flex-1 flex flex-col justify-center">
+                    <div class="flex gap-2 mb-6">
+                           <span class="px-4 py-1 rounded-full bg-indigo-100 text-indigo-700 text-xs font-bold">Figma</span>
+                        <span class="px-4 py-1 rounded-full bg-indigo-100 text-indigo-700 text-xs font-bold">REACT</span>
+                        <span class="px-4 py-1 rounded-full bg-gray-100 text-gray-700 text-xs font-bold">TYPESCRIPT</span>
+
+                    </div>
+
+                    <h3 class="text-4xl font-black mb-6">Internal Resource Dashboard</h3>
+
+                    <p class="text-gray-600 text-lg mb-8 leading-relaxed">
+                      Designed a clean and user-friendly dashboard interface for managing internal resources. Focused on improving navigation, visual hierarchy, and efficient data entry for project managers. Created wireframes, UI components, and responsive layouts using Figma
+                    </p>
+
+                    <div class="grid grid-cols-2 gap-6 mb-10">
+                        <div>
+                            <h5 class="text-xs font-black text-gray-400 uppercase tracking-widest mb-2">Design System</h5>
+                            <p class="text-sm font-bold">Typography, Colors, Components</p>
+                        </div>
+                        <div>
+                            <h5 class="text-xs font-black text-gray-400 uppercase tracking-widest mb-2">Tools Used</h5>
+                            <p class="text-sm font-bold">Figma, Auto Layout, Prototyping</p>
+                        </div>
+                    </div>
+
+                    <!-- <a href="#" class="text-lg font-black inline-flex items-center text-indigo-600 hover:gap-3 transition-all">
+                         <i class="fa-solid fa-arrow-right-long ml-2"></i>
+                    </a> -->
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+```
+<section class="py-24 bg-gray-900 text-white rounded-[3rem] mx-4">
+  <div class="max-w-7xl mx-auto px-6">
+
+    <div class="text-center mb-20">
+      <h2 class="text-xs font-black text-blue-400 uppercase tracking-[0.3em] mb-4">My Approach</h2>
+      <h3 class="text-4xl font-black">Professional Engineering Workflow</h3>
+    </div>
+
+    <div class="grid md:grid-cols-5 gap-12 relative">
+
+      <div class="relative text-center md:text-left">
+        <div class="text-6xl font-black text-white/5 absolute -top-8 -left-4">01</div>
+        <h4 class="text-xl font-bold mb-4 mt-4">Discovery</h4>
+        <p class="text-gray-400 text-sm leading-relaxed">
+          Understanding project goals and user needs to define clear requirements.
+        </p>
+      </div>
+
+      <div class="relative text-center md:text-left">
+        <div class="text-6xl font-black text-white/5 absolute -top-8 -left-4">02</div>
+        <h4 class="text-xl font-bold mb-4 mt-4">UI/UX Design</h4>
+        <p class="text-gray-400 text-sm leading-relaxed">
+          Creating wireframes and UI designs using Figma with focus on clean and responsive layouts.
+        </p>
+      </div>
+
+      <div class="relative text-center md:text-left">
+        <div class="text-6xl font-black text-white/5 absolute -top-8 -left-4">03</div>
+        <h4 class="text-xl font-bold mb-4 mt-4">Development</h4>
+        <p class="text-gray-400 text-sm leading-relaxed">
+          Building responsive web applications using React.js, Next.js, HTML, CSS and Javascript.
+        </p>
+      </div>
+
+
+
+
+        <div class="relative text-center md:text-left">
+        <div class="text-6xl font-black text-white/5 absolute -top-8 -left-4">04</div>
+        <h4 class="text-xl font-bold mb-4 mt-4">ApI & Database</h4>
+        <p class="text-gray-400 text-sm leading-relaxed">
+         Integrating REST APIs and connecting applications with SQL databases for dynamic data.
+        </p>
+      </div>
+
+      <div class="relative text-center md:text-left">
+        <div class="text-6xl font-black text-white/5 absolute -top-8 -left-4">05</div>
+        <h4 class="text-xl font-bold mb-4 mt-4">Optimization</h4>
+        <p class="text-gray-400 text-sm leading-relaxed">
+          Testing Performance and improving responsiveness before deployment.
+        </p>
+      </div>
+
+    
+
+    </div>
+  </div>
+</section>
+
+<section id="tech" class="py-32 bg-white">
+  <div class="max-w-7xl mx-auto px-6">
+
+    <div class="grid lg:grid-cols-4 md:grid-cols-2 gap-8">
+
+   
+      <div>
+        <h2 class="text-xs font-black text-blue-600 uppercase tracking-[0.3em] mb-4">
+          Technical Toolkit
+        </h2>
+
+        <h3 class="text-2xl font-black mb-4 leading-tight">
+          Modern technologies for modern solutions.
+        </h3>
+
+        <p class="text-gray-500 text-sm mb-6 leading-relaxed">
+          Specialized in the React ecosystem, leveraging <b>Next.js</b> and <b>Ant Design</b> for professional-grade applications.
+        </p>
+
+        <a href="mailto:shekarmamidi430@gmail.com"
+          class="font-bold border-b-2 border-black pb-1 hover:text-blue-600 hover:border-blue-600 transition">
+          Let's discuss
+        </a>
+      </div>
+
+   
+      <div class="p-6 rounded-3xl bg-gray-50">
+        <h4 class="font-black text-blue-600 mb-6 text-sm uppercase tracking-widest">
+          Frontend
+        </h4>
+
+        <ul class="space-y-3 font-bold text-gray-800">
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScrIPT</li>
+          <li>React.js</li>
+          <li>NEXT.JS</li>
+        </ul>
+      </div>
+
+   
+      <div class="p-6 rounded-3xl bg-gray-50">
+        <h4 class="font-black text-blue-600 mb-6 text-sm uppercase tracking-widest">
+          Styling
+        </h4>
+
+        <ul class="space-y-3 font-bold text-gray-800">
+          <li>Ant Design </li>
+          <li>Tailwind CSS</li>
+          <li>Responsive Design</li>
+     
+        </ul>
+      </div>
+
+      <div class="p-6 rounded-3xl bg-gray-50">
+        <h4 class="font-black text-blue-600 mb-6 text-sm uppercase tracking-widest">
+          UI / UX
+        </h4>
+
+        <ul class="space-y-3 font-bold text-gray-800">
+          <li>Wireframing</li>
+          <li>Figma</li>
+          <li>User Experience</li>
+          <li>Responsive Layout Design</li>
+        </ul>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+<section id="experience" class="py-24 bg-gray-50">
+    <div class="max-w-4xl mx-auto px-6">
+        <h2 class="text-4xl font-black mb-16 text-center">Work Experience</h2>
+
+        <div class="bg-white p-10 rounded-[2.5rem] shadow-sm border border-gray-100 relative overflow-hidden reveal">
+            
+            <div class="absolute right-0 top-0 bg-blue-600 text-white px-6 py-2 rounded-bl-2xl text-xs font-bold uppercase tracking-widest">
+                Current Role
+            </div>
+
+            <h3 class="text-2xl font-black mb-1">Frontend & UI/UX Developer</h3>
+
+            <p class="text-blue-600 font-bold mb-6">
+                Pragmatiq Systems • May 2025 - Present
+            </p>
+
+            <ul class="space-y-4 text-gray-500 font-medium">
+                
+                <li class="flex items-start">
+                    <span class="w-1.5 h-1.5 rounded-full bg-blue-600 mt-2 mr-3 shrink-0"></span>
+                    Designing modern website layouts and UI components using Figma.
+                </li>
+
+                <li class="flex items-start">
+                    <span class="w-1.5 h-1.5 rounded-full bg-blue-600 mt-2 mr-3 shrink-0"></span>
+                    Developing responsive websites and dashboards using Next.js and Ant Design.
+                </li>
+
+                <li class="flex items-start">
+                    <span class="w-1.5 h-1.5 rounded-full bg-blue-600 mt-2 mr-3 shrink-0"></span>
+                    Converting UI/UX designs into pixel-perfect, responsive web pages.
+                </li>
+
+                <li class="flex items-start">
+                    <span class="w-1.5 h-1.5 rounded-full bg-blue-600 mt-2 mr-3 shrink-0"></span>
+                    Creating user-friendly interfaces for both web and mobile experiences.
+                </li>
+                <li class="flex items-start">
+    <span class="w-1.5 h-1.5 rounded-full bg-blue-600 mt-2 mr-3 shrink-0"></span>
+    Implementing REST API integration and handling basic SQL database operations.
+</li>
+
+            </ul>
+
+        </div>
+    </div>
+</section>
+
+
+<footer id="contact" class="bg-black text-white pt-32 pb-16 px-6">
+    <div class="max-w-7xl mx-auto text-center md:text-left">
+        <div class="flex flex-col lg:flex-row justify-between items-start gap-16 mb-24">
+            
+            <div class="max-w-xl">
+                <h2 class="text-5xl md:text-7xl font-black mb-8 leading-[0.9]">
+                    Let's build <span class="text-blue-600">exceptional.</span>
+                </h2>
+                <p class="text-gray-400 text-xl">
+                    Currently accepting full-time roles in Hyderabad or remote.
+                </p>
+            </div>
+
+            <div class="flex flex-col gap-8 w-full lg:w-auto">
+                
+                <a href="mailto:mshekar.dev@gmail.com" 
+                   class="text-3xl md:text-5xl font-black hover:text-blue-600 transition break-all">
+                   mshekar.dev@gmail.com
+                </a>
+
+                <div class="flex justify-center md:justify-start gap-8 text-4xl">
+                    <a href="https://linkedin.com" target="_blank" class="hover:text-blue-600 transition">
+                        <i class="fa-brands fa-linkedin"></i>
+                    </a>
+                    <a href="https://github.com" target="_blank" class="hover:text-gray-400 transition">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+
+        <p class="text-gray-500 font-bold text-sm border-t border-white/10 pt-10">
+            © 2026 SOMESHEKAR RAO MAMIDI. ALL RIGHTS RESERVED.
+        </p>
+    </div>
+</footer>
+
+    <script>
+        function reveal() {
+            var reveals = document.querySelectorAll(".reveal");
+            for (var i = 0; i < reveals.length; i++) {
+                var windowHeight = window.innerHeight;
+                var elementTop = reveals[i].getBoundingClientRect().top;
+                var elementVisible = 150;
+                if (elementTop < windowHeight - elementVisible) {
+                    reveals[i].classList.add("active");
+                }
+            }
+        }
+        window.addEventListener("scroll", reveal);
+        reveal();
+    </script>
+</body>
+</html>
